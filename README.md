@@ -35,22 +35,7 @@ class Khodor:
 
 ---
 
-### 🚀 Featured work
-
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| 📝 **arabic-ai-kit** | Renders Arabic and English AI output with the correct direction, for HTML and terminal. | JavaScript, markdown-it, Node.js | [Code](https://github.com/KhodorRifaii/arabic-ai-kit) · [npm](https://www.npmjs.com/package/arabic-ai-kit) · [Demo](https://khodorrifaii.github.io/arabic-ai-kit/docs/demo.html) |
-| 🤖 **Responsive AI Document Chatbot** | Answers questions from uploaded PDF, Word, text and CSV files, with sources. | Node.js, Express, LangChain.js, Gemini | [Code](https://github.com/KhodorRifaii/Responsive-AI-Chatbot) · [Live demo](https://responsive-ai-chatbot.onrender.com) |
-| ✋ **ASL Sign Language Detection** | A CNN that recognises the ASL alphabet from a webcam, with MediaPipe hand tracking. 99.1% test accuracy on the dataset's held-out split. | Python, TensorFlow/Keras, OpenCV, MediaPipe | [Code](https://github.com/KhodorRifaii/asl-sign-language-detection) |
-| 🏈 **NFL Big Data Bowl 2027** | Tests whether a Combine sensor measure helps predict rookie route speed. Held-out error 0.408 to 0.358 yd/s, with an interval that includes zero. | Python, pandas, scikit-learn | [Code](https://github.com/KhodorRifaii/NFL-Big-Data-Bowl-2027) |
-| 🛍️ **Online Retail Analysis** | Exploratory analysis of 541,909 transactions: customers, products, cancellations and sales by market. | Python, pandas, Jupyter | [Code](https://github.com/KhodorRifaii/retail-store) |
-| 💘 **MatchMakerAI** | Predicts relationship status from a short self-description and age. | Python, scikit-learn, Jupyter | [Code](https://github.com/KhodorRifaii/MatchMakerAI) |
-
----
-
 ### 📈 GitHub activity
-
-Most of my GitHub work is commits (about 99% of contributions this year), with some issues and pull requests on my own projects. The public contribution graph is on [my profile](https://github.com/KhodorRifaii).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg" />
