@@ -6,6 +6,7 @@
 
 <br/>
 
+<a href="https://elrifaii.com"><img src="https://img.shields.io/badge/Website-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
 <a href="mailto:khodor@elrifaii.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 
