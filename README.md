@@ -37,6 +37,10 @@ class Khodor:
 
 ### 📈 GitHub activity
 
+<p align="center">
+<img src="https://ghchart.rshah.org/40c463/KhodorRifaii" alt="Contribution graph" width="100%"/>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg" />
   <img alt="Contribution snake" src="dist/github-contribution-grid-snake.svg" width="100%" />
