@@ -37,10 +37,6 @@ class Khodor:
 
 ### 📈 GitHub activity
 
-<p align="center">
-<img src="dist/contribution-heatmap.svg" alt="Contribution heatmap, last year" width="100%"/>
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg" />
   <img alt="Contribution snake" src="dist/github-contribution-grid-snake.svg" width="100%" />
