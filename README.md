@@ -1,30 +1,75 @@
-# Khodor Rifaii
+<div align="center">
 
-AI and machine learning engineer. I build LLM applications, retrieval-augmented generation (RAG), machine learning models and data analysis tools, and I publish the open source parts.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Khodor%20Rifaii&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Agents&descSize=18&descAlignY=60" alt="Khodor Rifaii, AI Engineer"/>
 
-[elrifaii.com](https://elrifaii.com) · [LinkedIn](https://linkedin.com/in/khodorrifaii) · khodor@elrifaii.com
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=620&lines=AI+and+ML+engineer;LLM+apps+and+RAG;Machine+learning+and+data+analysis;Open+source+and+open+to+roles" alt="Typing intro"/>
 
-## Featured projects
+<br/>
 
-**[arabic-ai-kit](https://github.com/KhodorRifaii/arabic-ai-kit)**: renders Arabic and English AI chat output with the correct text direction, for HTML and terminal. JavaScript, markdown-it, Node.js. [npm](https://www.npmjs.com/package/arabic-ai-kit) · [demo](https://khodorrifaii.github.io/arabic-ai-kit/docs/demo.html)
+<a href="https://elrifaii.com"><img src="https://img.shields.io/badge/Website-elrifaii.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://linkedin.com/in/khodorrifaii"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:khodor@elrifaii.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-**[Responsive-AI-Chatbot](https://github.com/KhodorRifaii/Responsive-AI-Chatbot)**: answers questions from uploaded PDF, Word, text and CSV files, with sources. Node.js, LangChain.js, Gemini. [Live demo](https://responsive-ai-chatbot.onrender.com)
+</div>
 
-**[asl-sign-language-detection](https://github.com/KhodorRifaii/asl-sign-language-detection)**: a CNN that recognises the ASL alphabet from a webcam, with MediaPipe hand tracking. Python, TensorFlow/Keras, OpenCV. 99.1% test accuracy on the held-out split of the dataset.
+```python
+class Khodor:
+    def away_from_keyboard(self):
+        return {
+            "chess":   "planning five moves ahead",
+            "running": "my best debugging happens at km 5",
+            "reading": "always one more chapter",
+            "tea":     "fuel for every long build",
+        }
+```
 
-**[NFL-Big-Data-Bowl-2027](https://github.com/KhodorRifaii/NFL-Big-Data-Bowl-2027)**: tests whether a Combine sensor measure helps predict rookie NFL route speed. Python, pandas, scikit-learn. Held-out error went from 0.408 to 0.358 yd/s, and the interval includes zero, so the gain is uncertain.
+---
 
-**[retail-store](https://github.com/KhodorRifaii/retail-store)**: exploratory analysis of 541,909 online retail transactions: customers, products, cancellations and sales by market. Python, pandas, Jupyter.
+### 👋 About me
 
-**[MatchMakerAI](https://github.com/KhodorRifaii/MatchMakerAI)**: an NLP model that predicts relationship status from a short self-description and age. Python, Jupyter, scikit-learn.
+- 🧠 AI and machine learning engineer, Computer Science graduate (LIU), open to roles
+- 🛠️ I build LLM applications, retrieval-augmented generation (RAG), machine learning models and data analysis tools
+- 📦 I publish the open source parts: [arabic-ai-kit](https://github.com/KhodorRifaii/arabic-ai-kit) on npm, and the notebooks and apps linked below
+- 💬 Ask me about RAG, LangChain, Python, Node.js and machine learning
+- 🤝 Issues, ideas and contributions are welcome on any project
 
-## Open source
+---
 
-Most of my public work is in the repositories above. Ideas, issues and contributions are welcome: open an [issue](https://github.com/KhodorRifaii/arabic-ai-kit/issues) on any project, or reach out by email.
+### 🚀 Featured work
 
-## Tech stack
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| 📝 **arabic-ai-kit** | Renders Arabic and English AI output with the correct direction, for HTML and terminal. | JavaScript, markdown-it, Node.js | [Code](https://github.com/KhodorRifaii/arabic-ai-kit) · [npm](https://www.npmjs.com/package/arabic-ai-kit) · [Demo](https://khodorrifaii.github.io/arabic-ai-kit/docs/demo.html) |
+| 🤖 **Responsive AI Document Chatbot** | Answers questions from uploaded PDF, Word, text and CSV files, with sources. | Node.js, Express, LangChain.js, Gemini | [Code](https://github.com/KhodorRifaii/Responsive-AI-Chatbot) · [Live demo](https://responsive-ai-chatbot.onrender.com) |
+| ✋ **ASL Sign Language Detection** | A CNN that recognises the ASL alphabet from a webcam, with MediaPipe hand tracking. 99.1% test accuracy on the dataset's held-out split. | Python, TensorFlow/Keras, OpenCV, MediaPipe | [Code](https://github.com/KhodorRifaii/asl-sign-language-detection) |
+| 🏈 **NFL Big Data Bowl 2027** | Tests whether a Combine sensor measure helps predict rookie route speed. Held-out error 0.408 to 0.358 yd/s, with an interval that includes zero. | Python, pandas, scikit-learn | [Code](https://github.com/KhodorRifaii/NFL-Big-Data-Bowl-2027) |
+| 🛍️ **Online Retail Analysis** | Exploratory analysis of 541,909 transactions: customers, products, cancellations and sales by market. | Python, pandas, Jupyter | [Code](https://github.com/KhodorRifaii/retail-store) |
+| 💘 **MatchMakerAI** | Predicts relationship status from a short self-description and age. | Python, scikit-learn, Jupyter | [Code](https://github.com/KhodorRifaii/MatchMakerAI) |
 
-- **Languages:** Python, JavaScript (Node.js), SQL, C
-- **AI and machine learning:** TensorFlow/Keras, scikit-learn, pandas, OpenCV, MediaPipe
-- **LLMs and RAG:** LangChain.js, Gemini, retrieval-augmented generation
-- **Tools:** Git, GitHub Actions, Jupyter, npm
+---
+
+### 🧰 Tech stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**AI and machine learning**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+**Backend and tools**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" alt=""/>
+
+</div>
