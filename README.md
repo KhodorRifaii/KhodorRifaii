@@ -37,6 +37,11 @@ class Khodor:
 
 ### 📈 GitHub activity
 
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=KhodorRifaii&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=KhodorRifaii&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg" />
   <img alt="Contribution snake" src="dist/github-contribution-grid-snake.svg" width="100%" />
@@ -44,23 +49,13 @@ class Khodor:
 
 ### 🧰 Tech stack
 
-**Languages**
+**Languages:** Python · JavaScript · SQL
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Machine learning and data:** TensorFlow/Keras · scikit-learn · pandas · OpenCV · MediaPipe · Jupyter
 
-**AI and machine learning**
+**LLMs and RAG:** LangChain.js · Gemini · retrieval-augmented generation
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-**Backend and tools**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Backend and tools:** Node.js · Express · Git · npm
 
 <div align="center">
 
