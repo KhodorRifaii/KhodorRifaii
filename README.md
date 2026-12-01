@@ -52,6 +52,11 @@ class Khodor:
 
 Most of my GitHub work is commits (about 99% of contributions this year), with some issues and pull requests on my own projects. The public contribution graph is on [my profile](https://github.com/KhodorRifaii).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg" />
+  <img alt="Contribution snake" src="dist/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
 ### 🧰 Tech stack
 
 **Languages**
