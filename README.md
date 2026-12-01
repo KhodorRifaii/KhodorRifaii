@@ -29,6 +29,8 @@ class Khodor:
 - 🛠️ I build LLM applications, retrieval-augmented generation (RAG), machine learning models and data analysis tools
 - 📦 I publish the open source parts: [arabic-ai-kit](https://github.com/KhodorRifaii/arabic-ai-kit) on npm, and the notebooks and apps linked below
 - 💬 Ask me about RAG, LangChain, Python, Node.js and machine learning
+- 🔭 Now: evaluating retrieval quality for RAG apps, and turning my open source tools into things other developers can run
+- 📬 Looking for: AI engineering roles, and people to build practical AI tools with (open an issue or send an email)
 - 🤝 Issues, ideas and contributions are welcome on any project
 
 ---
