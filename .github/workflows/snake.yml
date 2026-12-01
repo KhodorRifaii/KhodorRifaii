@@ -24,6 +24,14 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%233b82f6
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%233b82f6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build the streak card
+        run: node scripts/streak.mjs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: KhodorRifaii
       - name: Commit the SVGs
         run: |
           git config user.name "github-actions[bot]"
