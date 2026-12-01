@@ -48,6 +48,10 @@ class Khodor:
 
 ---
 
+### 📈 GitHub activity
+
+Most of my GitHub work is commits (about 99% of contributions this year), with some issues and pull requests on my own projects. The public contribution graph is on [my profile](https://github.com/KhodorRifaii).
+
 ### 🧰 Tech stack
 
 **Languages**
