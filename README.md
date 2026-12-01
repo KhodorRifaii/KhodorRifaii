@@ -61,6 +61,8 @@ class Khodor:
 
 ### 📊 GitHub Stats
 
+**258 contributions in the last year** (GitHub contribution calendar, as of 1 December 2026): 225 commits, 19 pull requests, 3 issues.
+
 <p align="center">
 <img src="https://github-readme-stats-fast.vercel.app/api?username=KhodorRifaii&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
 <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KhodorRifaii&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
