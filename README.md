@@ -38,7 +38,7 @@ class Khodor:
 ### 📈 GitHub activity
 
 <p align="center">
-<img src="https://ghchart.rshah.org/40c463/KhodorRifaii" alt="Contribution graph" width="100%"/>
+<img src="dist/contribution-heatmap.svg" alt="Contribution heatmap, last year" width="100%"/>
 </p>
 
 <picture>
@@ -63,10 +63,6 @@ class Khodor:
 </p>
 
 ### 📊 GitHub Stats
-
-<p align="center">
-<img src="https://ghchart.rshah.org/40c463/KhodorRifaii" alt="Contribution graph" width="100%"/>
-</p>
 
 <p align="center">
 <img src="https://github-readme-stats-fast.vercel.app/api?username=KhodorRifaii&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
