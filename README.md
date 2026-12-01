@@ -71,6 +71,7 @@ class Khodor:
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=KhodorRifaii&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=KhodorRifaii&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 </p>
 
 <div align="center">
