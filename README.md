@@ -37,11 +37,6 @@ class Khodor:
 
 ### 📈 GitHub activity
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=KhodorRifaii&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=KhodorRifaii&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg" />
   <img alt="Contribution snake" src="dist/github-contribution-grid-snake.svg" width="100%" />
@@ -56,6 +51,18 @@ class Khodor:
 **LLMs and RAG:** LangChain.js · Gemini · retrieval-augmented generation
 
 **Backend and tools:** Node.js · Express · Git · npm
+
+### 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats-fast.vercel.app/api?username=KhodorRifaii&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KhodorRifaii&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=KhodorRifaii&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=KhodorRifaii&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+</p>
 
 <div align="center">
 
