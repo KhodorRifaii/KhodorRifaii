@@ -58,18 +58,6 @@ class Khodor:
 
 </p>
 
-### 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats-fast.vercel.app/api?username=KhodorRifaii&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KhodorRifaii&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-</p>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=KhodorRifaii&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views"/>
-<img src="dist/streak.svg" alt="Current and longest contribution streak" width="100%"/>
-</p>
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" alt=""/>
