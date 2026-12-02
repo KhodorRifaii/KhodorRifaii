@@ -27,9 +27,9 @@ class Khodor:
 
 - 🧠 AI and machine learning engineer, Computer Science graduate (LIU), open to roles
 - 🛠️ I build LLM applications, retrieval-augmented generation (RAG), machine learning models and data analysis tools
-- 📦 I publish the open source parts: [arabic-ai-kit](https://github.com/KhodorRifaii/arabic-ai-kit) on npm, and the notebooks and apps linked below
+- 📦 Open source: [Agentic-team](https://github.com/KhodorRifaii/Agentic-team), five Claude Code agents with an independent QA check (v0.1.0), and [arabic-ai-kit](https://github.com/KhodorRifaii/arabic-ai-kit), right-to-left output for mixed Arabic and English AI chat, on npm
 - 💬 Ask me about RAG, LangChain, Python, Node.js and machine learning
-- 🔭 Now: evaluating retrieval quality for RAG apps, and turning my open source tools into things other developers can run
+- 🔭 Now: making Agentic-team easier to try, and evaluating retrieval quality for RAG apps
 - 📬 Looking for: AI engineering roles, and people to build practical AI tools with (open an issue or send an email)
 - 🤝 Issues, ideas and contributions are welcome on any project
 
